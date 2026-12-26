@@ -112,7 +112,6 @@ Develop web and backend projects independently, from requirements and implementa
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sairitik008&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Sairitik Naidu GitHub statistics" />
 <img src="https://ghchart.rshah.org/70A5FD/Sairitik008" alt="Sairitik Naidu GitHub contribution chart" />
 
 </div>
