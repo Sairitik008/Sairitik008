@@ -72,7 +72,13 @@ Develop web and backend projects independently, from requirements and implementa
 
 ## Writing and community
 
-I write and share technical material on [Hashnode](https://hashnode.com/@sairitik007) and [Medium](https://medium.com/@sairitiknaidu7). Find more on [YouTube](https://www.youtube.com/@SairitikCodeClash), [Instagram](https://www.instagram.com/sairitik.codes/), and [Topmate](https://topmate.io/sairitik_naidu10/).
+I use writing and community channels to share what I am learning and to help other people work through technical problems.
+
+| Writing | Teaching and community |
+| --- | --- |
+| [Hashnode](https://hashnode.com/@sairitik007) | [YouTube](https://www.youtube.com/@SairitikCodeClash) |
+| [Medium](https://medium.com/@sairitiknaidu7) | [Instagram](https://www.instagram.com/sairitik.codes/) |
+|  | [Topmate](https://topmate.io/sairitik_naidu10/) |
 
 ## Education
 
