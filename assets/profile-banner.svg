@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sairitik Naidu profile banner</title>
+  <desc id="desc">Full-stack engineer portfolio banner</desc>
+  <rect width="1200" height="300" fill="#0b0c0e"/>
+  <circle cx="1080" cy="35" r="240" fill="#f5b544" opacity=".035"/>
+  <circle cx="1100" cy="45" r="150" fill="none" stroke="#f5b544" opacity=".12"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="70" y="90" fill="#f5b544" font-size="20" letter-spacing="5">SAIRITIK NAIDU</text>
+    <text x="70" y="157" fill="#f7f3ea" font-size="58" font-weight="700">Full-stack engineer</text>
+  </g>
+  <text x="74" y="202" fill="#c9c4ba" font-family="Arial, sans-serif" font-size="22">I ship practical web tools, browser extensions, and reliable APIs.</text>
+  <text x="74" y="242" fill="#8f8a80" font-family="'Courier New', monospace" font-size="16">Nagpur, Maharashtra · Backend · React · Node.js · Java</text>
+  <line x1="70" y1="265" x2="1130" y2="265" stroke="#34363a"/>
+  <rect x="70" y="278" width="104" height="4" fill="#f5b544"/>
+</svg>
