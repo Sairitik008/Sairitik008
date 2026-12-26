@@ -26,9 +26,9 @@
       <text x="95" y="350" fill="#8f8a80" font-family="'Courier New', monospace" font-size="13">React · Express · MongoDB · JWT</text>
     </g>
     <g>
-      <text x="645" y="288" fill="#f5b544" font-size="20" font-weight="700">Taskflow Backend</text>
-      <text x="645" y="317" fill="#c9c4ba" font-size="15">REST API task management with production-minded structure.</text>
-      <text x="645" y="350" fill="#8f8a80" font-family="'Courier New', monospace" font-size="13">Node.js · Express · REST APIs</text>
+      <text x="645" y="288" fill="#f5b544" font-size="20" font-weight="700">DraftWise</text>
+      <text x="645" y="317" fill="#c9c4ba" font-size="15">A collection of Python projects ranging from basic to advanced.</text>
+      <text x="645" y="350" fill="#8f8a80" font-family="'Courier New', monospace" font-size="13">Python · Web application</text>
     </g>
   </g>
 </svg>

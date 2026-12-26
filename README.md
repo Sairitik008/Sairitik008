@@ -32,15 +32,9 @@ Browser extension for identifying deceptive shopping interface patterns, backed 
 
 Learning and placement platform for engineering students, covering curricula, mock exams, coding exercises, authentication, and administration. React, Express, MongoDB, JWT, and Zod.
 
-### [Taskflow Backend](https://github.com/Sairitik008/taskflow-backend)
+### [DraftWise](https://draftwise-opal.vercel.app/)
 
-Backend task-management project organized around REST APIs and application structure. Node.js, Express, and REST APIs.
-
-Related: [Task Management Frontend](https://github.com/Sairitik008/Crud-backend-task-management-)
-
-### [Wallet Service](https://github.com/Sairitik008/wallet-service)
-
-Public Java backend repository for exploring wallet-service implementation and backend concepts.
+A collection of Python projects ranging from basic to advanced. [View the live app](https://draftwise-opal.vercel.app/) or [project repository](https://github.com/Sairitik008/draftwise). Repository: private.
 
 ## Toolkit
 
