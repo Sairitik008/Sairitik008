@@ -2,140 +2,144 @@
 
 # Sairitik Naidu
 
-### Backend Engineer · Software Developer · Full-Stack Engineer
+### Backend engineer · Full-stack developer
 
-I build reliable APIs, practical backend systems, and full-stack products — with a focus on integration work, debugging, and AI-assisted workflows.
+I build APIs and web applications, work through integrations and bugs, and am interested in AI-assisted developer workflows.
 
-**Nagpur, Maharashtra, India · Immediate Joiner**
+Nagpur, Maharashtra, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=70A5FD)](https://sairitik.is-a.dev/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sairitik008)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sairitiknaidu7@gmail.com)
+[Portfolio](https://sairitik.is-a.dev/) · [GitHub](https://github.com/Sairitik008) · [Email](mailto:sairitiknaidu7@gmail.com)
 
 </div>
 
-## About
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sairitik008&style=for-the-badge&color=70a5fd&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/Sairitik008?tab=followers"><img src="https://img.shields.io/github/followers/Sairitik008?style=for-the-badge&logo=github&color=70a5fd&labelColor=0d1117" alt="GitHub followers" /></a>
+</p>
 
-Backend-focused software engineer working across REST APIs, client integrations, databases, full-stack applications, production support, and applied AI.
+## Profile signal
 
-I value clear contracts, defensive implementation, measurable verification, and software that is understandable under failure. My experience includes API integration, MySQL and MongoDB, backend modules, testing, code reviews, and resolving production issues.
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sairitik008&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&title_color=70a5fd&icon_color=a855f7" alt="Sairitik Naidu's GitHub stats" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Sairitik008&hide_border=true&theme=tokyonight&ring=70a5fd&fire=a855f7&currStreakLabel=70a5fd" alt="Sairitik Naidu's GitHub streak" />
+</p>
 
-## Technical Expertise
+## A little about me
 
-**Languages**
-Python · JavaScript · TypeScript · Java · SQL · C · C++
+I care about clear contracts, predictable behavior, and code that is understandable when something goes wrong. My work has included REST APIs, client integrations, MySQL and MongoDB, backend modules, testing, code reviews, and production support.
 
-**Backend**
-Node.js · Express.js · Flask · FastAPI · REST APIs · JWT · RBAC
+I am currently open to backend and full-stack opportunities.
 
-**Frontend**
-React · Next.js · HTML5 · CSS3 · Tailwind CSS
+## Selected work
 
-**Databases**
-PostgreSQL · MySQL · MongoDB · Redis
+<p align="center">
+  <a href="https://github.com/Sairitik008/LMS-cloud-sai">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sairitik008&repo=LMS-cloud-sai&theme=tokyonight&hide_border=true" alt="LMS Cloud Sai repository" />
+  </a>
+  <a href="https://github.com/Sairitik008/taskflow-backend">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sairitik008&repo=taskflow-backend&theme=tokyonight&hide_border=true" alt="Taskflow Backend repository" />
+  </a>
+  <a href="https://github.com/Sairitik008/wallet-service">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sairitik008&repo=wallet-service&theme=tokyonight&hide_border=true" alt="Wallet Service repository" />
+  </a>
+  <a href="https://github.com/Sairitik008/Crud-backend-task-management-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sairitik008&repo=Crud-backend-task-management-&theme=tokyonight&hide_border=true" alt="Task management frontend repository" />
+  </a>
+</p>
 
-**DevOps**
-Docker · GitHub Actions · Linux · CI/CD · AWS fundamentals · Vercel · Render
+### Sarameya ATS
 
-**Testing**
-Pytest · Jest · Vitest · Postman · Playwright basics
+[Live app](https://ai-resume-analyzer-6xq.pages.dev/) · Repository: private
 
-**AI**
-Gemini API · prompt design · embeddings · vector search · AI-assisted development
+A privacy-focused resume and job-description analyzer with in-browser document processing, deterministic scoring, and optional AI feedback.
 
-<sub>Experience varies across this stack; the categories describe practical use and active learning rather than expert-level proficiency in every technology.</sub>
+React · TypeScript · Vite · Web Workers · Flask · Python · Gemini API
 
-## Selected Projects
+### PatternShield Pro
 
-### [Sarameya ATS — AI Resume Analyzer](https://ai-resume-analyzer-6xq.pages.dev/)
+[Firefox Add-on](https://addons.mozilla.org/en-GB/firefox/addon/patternshield-pro/) · [Microsoft Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/patternshield-pro-dark-/plhhanjngegpjaalajjlbobomapojhei?hl=en-US) · Repository: private
 
-Privacy-focused resume and job-description analysis with deterministic scoring, in-browser document processing, and optional AI feedback.
+A browser extension for identifying deceptive shopping interface patterns. It uses JavaScript rules and a Python/Flask BERT service.
 
-**React · TypeScript · Vite · Web Workers · Flask · Python · Gemini API**
+JavaScript · Manifest V3 · Python · Flask · BERT
 
-Repository visibility is private. Live application: [Sarameya ATS](https://ai-resume-analyzer-6xq.pages.dev/)
+## Technical toolkit
 
----
+### Languages
 
-### [PatternShield Pro](https://addons.mozilla.org/en-GB/firefox/addon/patternshield-pro/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-Published browser extension for identifying deceptive shopping interface patterns, backed by JavaScript rules and a Python/Flask BERT service.
+### Backend and frontend
 
-**JavaScript · Manifest V3 · Python · Flask · BERT**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111111)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
-[Firefox Add-on](https://addons.mozilla.org/en-GB/firefox/addon/patternshield-pro/) · [Microsoft Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/patternshield-pro-dark-/plhhanjngegpjaalajjlbobomapojhei?hl=en-US)
+### Data and tooling
 
-Repository visibility is private.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
----
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sairitik008&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
+</p>
 
-### [LMS Cloud Sai](https://github.com/Sairitik008/LMS-cloud-sai)
+## Contribution activity
 
-Full-stack learning and placement platform for engineering students, with curricula, mock exams, coding exercises, authentication, and administrative tools.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sairitik008&hide_border=true&theme=tokyo-night&color=70a5fd&line=a855f7&point=70a5fd" alt="Sairitik Naidu's contribution graph" />
+</p>
 
-**React · Express · MongoDB · JWT · Zod**
+<p align="center">
+  <img src="https://ghchart.rshah.org/70A5FD/Sairitik008" alt="Sairitik Naidu's GitHub contribution chart" />
+</p>
 
-[Repository](https://github.com/Sairitik008/LMS-cloud-sai)
+## Experience
 
----
+### Integration Developer
 
-### [Taskflow Backend](https://github.com/Sairitik008/taskflow-backend)
+Cluematrix Technologies Pvt. Ltd. · Nov 2024-Mar 2026
 
-Backend task-management project structured around REST APIs and production-oriented application organization.
+Built and connected REST APIs and backend modules for client projects using Node.js, Express.js, MySQL, and MongoDB. Worked on API testing, code reviews, Git workflows, debugging, and production support.
 
-**Node.js · Express · REST APIs**
+### Technical Trainer and Technical Mentor
 
-[Repository](https://github.com/Sairitik008/taskflow-backend) · [Task Management Frontend](https://github.com/Sairitik008/Crud-backend-task-management-)
+Disha Computer Institute · Present
 
----
+Teach programming concepts and mentor learners one-on-one, with a focus on clear explanations and practical problem solving.
 
-### [Wallet Service](https://github.com/Sairitik008/wallet-service)
+### Freelance Software Developer
 
-Public backend repository exploring wallet-service implementation and Java backend concepts.
+Self-employed · Present
 
-**Java**
-
-[Repository](https://github.com/Sairitik008/wallet-service)
-
-## Engineering Experience
-
-**Integration Developer** · Cluematrix Technologies Pvt. Ltd. · Nov 2024–Mar 2026
-Built and connected REST APIs and backend modules for client projects using Node.js, Express.js, MySQL, and MongoDB. Participated in API testing, code reviews, debugging, Git workflows, and production support.
-
-**Technical Trainer & Technical Mentor** · Disha Computer Institute · Present
-Teach programming concepts and mentor learners one-on-one with an emphasis on clear explanations and practical problem solving.
-
-**Freelance Software Developer** · Self-employed · Present
 Develop web and backend projects independently, from requirements and implementation through deployment and support.
 
-## GitHub Activity
+## Writing and community
+
+I write and share technical material on [Hashnode](https://hashnode.com/@sairitik007) and [Medium](https://medium.com/@sairitiknaidu7). Find more of my work on [YouTube](https://www.youtube.com/@SairitikCodeClash), [Instagram](https://www.instagram.com/sairitik.codes/), and [Topmate](https://topmate.io/sairitik_naidu10/).
+
+## Education
+
+- MCA, RTMNU Nagpur University, 2022-2024
+- BCCA, RTMNU Nagpur University, 2019-2022
+- C/C++ Programming
+- Google Machine Learning Crash Course
+- Kaggle Intermediate Machine Learning
+- LLMOps and generative-AI learning
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/70A5FD/Sairitik008" alt="Sairitik Naidu GitHub contribution chart" />
+[Portfolio](https://sairitik.is-a.dev/) · [GitHub](https://github.com/Sairitik008) · [Email](mailto:sairitiknaidu7@gmail.com)
 
 </div>
-
-## Writing & Knowledge Sharing
-
-**Technical writing**
-
-[Hashnode](https://hashnode.com/@sairitik007) · [Medium](https://medium.com/@sairitiknaidu7)
-
-**Community & mentoring**
-
-[YouTube — Sairitik Code Clash](https://www.youtube.com/@SairitikCodeClash) · [Instagram](https://www.instagram.com/sairitik.codes/) · [Topmate](https://topmate.io/sairitik_naidu10/)
-
-## Education & Certifications
-
-- **MCA**, RTMNU Nagpur University — 2022–2024
-- **BCCA**, RTMNU Nagpur University — 2019–2022
-- C/C++ Programming · Google Machine Learning Crash Course · Kaggle Intermediate Machine Learning · LLMOps/generative-AI learning
-
-Additional certification issuer URLs should be added only when verified.
-
-## Connect
-
-[Portfolio](https://sairitik.is-a.dev/) · [GitHub](https://github.com/Sairitik008) · [Hashnode](https://hashnode.com/@sairitik007) · [Medium](https://medium.com/@sairitiknaidu7) · [YouTube](https://www.youtube.com/@SairitikCodeClash) · [Instagram](https://www.instagram.com/sairitik.codes/) · [Facebook](https://www.facebook.com/sairitik.codes/) · [Topmate](https://topmate.io/sairitik_naidu10/) · [Buy Me a Coffee](https://buymeacoffee.com/sairitiknaidu007)
-
-**Email:** sairitiknaidu7@gmail.com
