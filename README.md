@@ -4,7 +4,12 @@
 
 Software engineer based in Nagpur, India, open to relocation. I build full-stack applications and APIs, and I have 17 months of experience supporting and integrating real client systems. I care about clean code, careful tests, root-cause debugging, and using AI tools without trading away quality.
 
-[Portfolio](https://sairitik.is-a.dev/) · [GitHub](https://github.com/Sairitik008) · [LinkedIn](https://www.linkedin.com/in/sairitiknaidu/) · [Email](mailto:sairitiknaidu7@gmail.com)
+<p align="center">
+  <a href="https://sairitik.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B0C0E?style=for-the-badge&logo=googlechrome&logoColor=F5B544" /></a>
+  <a href="https://github.com/Sairitik008"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sairitiknaidu/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sairitiknaidu7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 Immediate joiner.
 
@@ -82,11 +87,20 @@ Built connected REST APIs and backend modules with Node.js, Express, MySQL, and 
 
 I use writing and community channels to share what I am learning and to help other people work through technical problems.
 
-| Writing | Teaching and community |
-| --- | --- |
-| [Hashnode](https://hashnode.com/@sairitik007) | [YouTube](https://www.youtube.com/@SairitikCodeClash) |
-| [Medium](https://medium.com/@sairitiknaidu7) | [Instagram](https://www.instagram.com/sairitik.codes/) |
-|  | [Topmate](https://topmate.io/sairitik_naidu10/) |
+**Writing**
+
+<p>
+  <a href="https://hashnode.com/@sairitik007"><img alt="Hashnode" src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" /></a>
+  <a href="https://medium.com/@sairitiknaidu7"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
+</p>
+
+**Teaching and community**
+
+<p>
+  <a href="https://www.youtube.com/@SairitikCodeClash"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://www.instagram.com/sairitik.codes/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://topmate.io/sairitik_naidu10/"><img alt="Topmate" src="https://img.shields.io/badge/Topmate-6C63FF?style=for-the-badge&logo=topmate&logoColor=white" /></a>
+</p>
 
 ## Education
 
@@ -105,6 +119,9 @@ I use writing and community channels to share what I am learning and to help oth
 
 <div align="center">
 
-[Portfolio](https://sairitik.is-a.dev/) · [GitHub](https://github.com/Sairitik008) · [LinkedIn](https://www.linkedin.com/in/sairitiknaidu/) · [Email](mailto:sairitiknaidu7@gmail.com)
+<a href="https://sairitik.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B0C0E?style=for-the-badge&logo=googlechrome&logoColor=F5B544" /></a>
+<a href="https://github.com/Sairitik008"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/sairitiknaidu/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:sairitiknaidu7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
