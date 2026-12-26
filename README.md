@@ -2,17 +2,19 @@
   <img src="./assets/profile-banner.svg" alt="Sairitik Naidu — Full-stack engineer" width="100%" />
 </div>
 
-Full-stack engineer based in Nagpur, India. I build practical web tools, browser extensions, and reliable APIs. My work spans React and Node.js, Java and Spring-style backend concepts, MySQL and MongoDB, integrations, debugging, and production support.
+Software engineer based in Nagpur, India, open to relocation. I build full-stack applications and APIs, and I have 17 months of experience supporting and integrating real client systems. I care about clean code, careful tests, root-cause debugging, and using AI tools without trading away quality.
 
 [Portfolio](https://sairitik.is-a.dev/) · [GitHub](https://github.com/Sairitik008) · [LinkedIn](https://www.linkedin.com/in/sairitiknaidu/) · [Email](mailto:sairitiknaidu7@gmail.com)
+
+Immediate joiner.
 
 ## What I do
 
 - Build and integrate REST APIs and backend modules
-- Develop full-stack products across React, Node.js, Express, Python, Java, and databases
-- Debug running systems and improve reliability
-- Teach programming concepts and mentor learners
-- Explore where AI can fit into useful software workflows
+- Develop full-stack products across React, Node.js, Python, Java, and relational or document databases
+- Trace production issues through logs and data, fix them, and verify the result
+- Review AI-generated code and test changes before they ship
+- Mentor students on programming, projects, and interview preparation
 
 ## Selected work
 
@@ -20,17 +22,23 @@ Full-stack engineer based in Nagpur, India. I build practical web tools, browser
   <img src="./assets/project-overview.svg" alt="Selected project overview" width="100%" />
 </div>
 
-### [Sarameya ATS](https://ai-resume-analyzer-6xq.pages.dev/)
+### AI Support Desk
 
-Privacy-focused resume and job-description analysis with in-browser document processing, deterministic scoring, and optional AI feedback. React, TypeScript, Vite, Web Workers, Flask, Python, and Gemini API. Repository: private.
+Full-stack application that sorts incoming support tickets by topic and urgency using an LLM. Includes authentication, an admin dashboard, automated tests, and a GitHub Actions CI pipeline. Deployed and live.
+
+Next.js · TypeScript · PostgreSQL · LLM API · GitHub Actions
 
 ### [PatternShield Pro](https://addons.mozilla.org/en-GB/firefox/addon/patternshield-pro/)
 
-Browser extension for identifying deceptive shopping interface patterns, backed by JavaScript rules and a Python/Flask BERT service. Also available on [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/patternshield-pro-dark-/plhhanjngegpjaalajjlbobomapojhei?hl=en-US). Repository: private.
+Browser extension for identifying deceptive shopping interface patterns, backed by JavaScript rules and a Python/Flask BERT service. Detects 12 kinds of misleading shopping designs, with 7 automated backend tests and builds for Firefox, Edge, and Chrome.
 
-### [LMS Cloud Sai](https://github.com/Sairitik008/LMS-cloud-sai)
+JavaScript · Python · Flask · BERT · [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/patternshield-pro/) · [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/patternshield-pro-dark-/plhhanjngegpjaalajjlbobomapojhei?hl=en-US)
 
-Learning and placement platform for engineering students, covering curricula, mock exams, coding exercises, authentication, and administration. React, Express, MongoDB, JWT, and Zod.
+### Scalable Link Service
+
+URL shortener built for load: Redis caching, rate limiting, an OpenAPI-style documented API, Docker support, and load testing with measured response times. Deployed and live.
+
+FastAPI · PostgreSQL · Redis · Docker · GitHub Actions
 
 ### [DraftWise](https://draftwise-opal.vercel.app/)
 
@@ -52,23 +60,23 @@ A collection of Python projects ranging from basic to advanced. [View the live a
 
 ## Experience
 
-### Integration Developer
-
-Cluematrix Technologies Pvt. Ltd. · Nov 2024-Mar 2026
-
-Built and connected REST APIs and backend modules for client projects using Node.js, Express.js, MySQL, and MongoDB. Worked on API testing, code reviews, Git workflows, debugging, and production support.
-
-### Technical Trainer and Technical Mentor
-
-Disha Computer Institute · Present
-
-Teach programming concepts and mentor learners one-on-one, with a focus on clear explanations and practical problem solving.
-
 ### Freelance Software Developer
 
-Self-employed · Present
+Self-employed · April 2026-Present
 
-Develop web and backend projects independently, from requirements and implementation through deployment and support.
+Design, build, test, and deploy web applications and APIs for clients, from requirements to live release. Use AI coding tools for speed, while reviewing and testing every change before it ships.
+
+### Technical Mentor
+
+Topmate · Present
+
+Mentor students on programming, projects, and interview preparation. Review code and explain bugs in plain language.
+
+### Integration Developer
+
+Cluematrix Technologies Pvt. Ltd., Nagpur · Nov 2024-Feb 2026
+
+Built connected REST APIs and backend modules with Node.js, Express, MySQL, and MongoDB for clients across seven industries. Traced production issues through logs and data, fixed them, and verified fixes before release. Worked in Git with peer reviews, API testing, and production support.
 
 ## Writing and community
 
@@ -82,12 +90,18 @@ I use writing and community channels to share what I am learning and to help oth
 
 ## Education
 
-- MCA, RTMNU Nagpur University, 2022-2024
-- BCCA, RTMNU Nagpur University, 2019-2022
+- MCA, RTMNU Nagpur University, 2022-2024, CGPA 8.67/10
+- BCCA, RTMNU Nagpur University, 2019-2022, CGPA 9.3/10
 - C/C++ Programming
 - Google Machine Learning Crash Course
 - Kaggle Intermediate Machine Learning
 - LLMOps and generative-AI learning
+
+## Certifications
+
+- Software Engineer Certificate, HackerRank
+- Problem Solving (Intermediate), HackerRank
+- Oracle Cloud Infrastructure Foundations Associate, Oracle
 
 <div align="center">
 
