@@ -25,9 +25,9 @@ I design and build reliable backend systems, REST APIs, full-stack applications,
 
 ## Main Projects
 
-### Sarameya — AI Resume Analyzer
+### Sarameya ATS — AI Resume Analyzer
 
-[Live application](https://sarameya.app) · [GitHub](https://github.com/Sairitik008/AI-Resume-Analyzer)
+[Live application](https://ai-resume-analyzer-6xq.pages.dev/) · [GitHub](https://github.com/Sairitik008/AI-Resume-Analyzer)
 
 A privacy-focused, stateless resume analysis application that helps candidates evaluate resume and job-description alignment without sending core analysis to a server.
 
@@ -37,6 +37,17 @@ A privacy-focused, stateless resume analysis application that helps candidates e
 - React 18, TypeScript, Vite, Flask, Python, Google Gemini optional feedback proxy
 - Privacy-first architecture, local browser history, and optional consent-based AI assistance
 - Security and quality work includes dependency audits, secret scanning, accessibility checks, scoring gates, coverage, and bundle budgets
+
+### PatternShield Pro
+
+[Firefox Add-on](https://addons.mozilla.org/en-GB/firefox/addon/patternshield-pro/) · [Microsoft Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/patternshield-pro-dark-/plhhanjngegpjaalajjlbobomapojhei?hl=en-US)
+
+A published browser extension for identifying deceptive shopping interface patterns, with on-device JavaScript rules and a Python/Flask BERT-backed backend.
+
+- Flags misleading interface patterns in shopping experiences
+- Firefox and Microsoft Edge published add-ons
+- JavaScript, Python, Flask, BERT, and Manifest V3
+- Automated backend testing and store-oriented production work
 
 ### DraftWise — AI Academic Writing Coach
 
